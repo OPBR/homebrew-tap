@@ -1,9 +1,9 @@
 cask "agent-archive" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.2"
-  sha256 arm:   "c61d07eb78971e4167253ec6dcb45eb48d503c54bb02e4716aa1c8d17a1c099d",
-         intel: "db64e6870d9b48e465b4e7cc58f931140ac077dc0d60a2e3f0febb66367cff37"
+  version "0.7.3"
+  sha256 arm:   "ad0f72d1b5e8c545d36fac22e55648af434ccc59920327495e35ae5efe43a475",
+         intel: "73c7a322b3933db340ab3abc9760352a4c52d49c107a0ba34a545adcf10e0e48"
 
   url "https://github.com/OPBR/agent-archive/releases/download/v#{version}/Agent.Archive_#{version}_#{arch}.dmg"
   name "Agent Archive"
